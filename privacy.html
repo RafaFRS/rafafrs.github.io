@@ -9,13 +9,13 @@
 <body>
 <p><a href="index.html">&larr; Finance Rafa</a></p>
 <h1>Privacy Policy</h1>
-<p>Effective date: 2026-12-08. Updated: 2026-12-11 (receipt photos and monthly summaries).</p>
+<p>Effective date: 2026-12-08. Updated: 2026-12-20 (cloud processing; until the move to the cloud is finished, the owner's computer still reads the notices from the owner's main mailbox).</p>
 <h2>Who uses this tool</h2>
-<p>Finance Rafa is used only by its owner, on the owner's own computer. It has no other users.</p>
+<p>Finance Rafa is used only by its owner. It has no other users. The program runs on the owner's computer and on GitHub Actions, inside a private repository.</p>
 <h2>Google data accessed</h2>
-<p>The tool requests the Gmail read-only scope (<code>gmail.readonly</code>). It uses this access only to read bank transaction notification e-mails.</p>
+<p>The tool requests the Gmail read-only scope (<code>gmail.readonly</code>). It uses this access to read a Gmail mailbox that receives only forwarded bank notices.</p>
 <h2>How data is stored and shared</h2>
-<p>Data is stored only locally in the owner's spreadsheet (and the owner's personal cloud storage). It is not sold, not shared with third parties, and not used for advertising.</p>
+<p>Transactions are stored in the owner's private database on Supabase, with a copy in the owner's spreadsheet. Data is not sold and not used for advertising. Gmail data is not sent to any AI.</p>
 <h2>Use of Google's Gemini API</h2>
 <p>Since 2026-12-11, no data from Gmail is sent to Gemini or any other AI service. The tool classifies bank transactions with fixed rules and with the categories the owner already used for the same merchant. A merchant it does not recognize is marked for the owner to review.</p>
 <h2>AI and machine learning</h2>
@@ -29,7 +29,7 @@
 <h2>Contact</h2>
 <p>Contact the developer through the developer contact listed on the Google consent screen.</p>
 <h2 lang="es">Resumen en espa&ntilde;ol</h2>
-<p lang="es">Finance Rafa lo usa solo su due&ntilde;o, en su propia computadora. Usa el acceso de solo lectura a Gmail (gmail.readonly) &uacute;nicamente para leer correos de notificaci&oacute;n de transacciones bancarias. Los datos se guardan solo en la hoja de c&aacute;lculo del due&ntilde;o (y su almacenamiento personal en la nube); no se venden, no se comparten y no se usan para publicidad. Desde el 2026-12-11 ning&uacute;n dato de Gmail se env&iacute;a a Gemini ni a otra IA: las transacciones se clasifican con reglas fijas y con las categor&iacute;as que el due&ntilde;o ya us&oacute; para el mismo comercio; un comercio desconocido queda marcado para revisi&oacute;n. Los datos de usuario de Google no se usan para entrenar modelos de IA. El acceso se puede revocar en https://myaccount.google.com/permissions.</p>
+<p lang="es">Finance Rafa lo usa solo su due&ntilde;o. Lee, con permiso de solo lectura, un buz&oacute;n de Gmail que recibe &uacute;nicamente avisos bancarios reenviados. El programa corre en la computadora del due&ntilde;o y en GitHub Actions, dentro de un repositorio privado. Los movimientos se guardan en la base de datos privada del due&ntilde;o en Supabase, con una copia en su hoja de c&aacute;lculo. Los datos no se venden ni se usan para publicidad, y los datos de Gmail no se env&iacute;an a ninguna IA. (Hasta que termine el cambio a la nube, la computadora del due&ntilde;o todav&iacute;a lee los avisos en su correo principal.) Desde el 2026-12-11 ning&uacute;n dato de Gmail se env&iacute;a a Gemini ni a otra IA: las transacciones se clasifican con reglas fijas y con las categor&iacute;as que el due&ntilde;o ya us&oacute; para el mismo comercio; un comercio desconocido queda marcado para revisi&oacute;n. Los datos de usuario de Google no se usan para entrenar modelos de IA. El acceso se puede revocar en https://myaccount.google.com/permissions.</p>
 <p lang="es">App Pisto del tel&eacute;fono: cuando el due&ntilde;o toma la foto de un recibo, la foto se env&iacute;a a la API Gemini de Google (plan gratuito) para leer el monto, la fecha, el comercio, los &uacute;ltimos 4 d&iacute;gitos de la tarjeta y los productos. El resumen del mes env&iacute;a solo nombres de categor&iacute;as y totales. En el plan gratuito, Google puede usar lo que recibe para mejorar sus productos. Las fotos de recibos no son datos de Gmail.</p>
 </body>
 </html>
